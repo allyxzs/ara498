@@ -1,0 +1,5 @@
+node_modules/
+__pycache__/
+*.pyc
+especime.html
+.DS_Store

@@ -1,0 +1,14 @@
+{
+  "name": "ara498-tipografia",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ARA 498 Tipografia — escala tipográfica, pares de fontes do sistema, ritmo vertical e espécime imprimível, 100% local.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "demo": "node src/cli.ts demo",
+    "serve": "node src/cli.ts serve",
+    "test": "node --test tests/testes.ts"
+  },
+  "license": "MIT"
+}

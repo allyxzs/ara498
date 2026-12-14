@@ -1,0 +1,3 @@
+#!/bin/sh
+# Lançador do ARA 498 Tipografia (Node >= 22, TypeScript nativo).
+exec node "$(dirname "$0")/src/cli.ts" "$@"
