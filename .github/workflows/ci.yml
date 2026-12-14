@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Permissão do lançador
+        run: chmod +x ara498 src/cli.ts
+      - name: Testes
+        run: node --test tests/testes.ts
+      - name: Demo determinística (duas rodadas idênticas)
+        run: |
+          ./ara498 demo > /tmp/demo498-a.json
+          ./ara498 demo > /tmp/demo498-b.json
+          diff /tmp/demo498-a.json /tmp/demo498-b.json
+      - name: Gráfico byte a byte
+        run: |
+          ./ara498 grafico --saida /tmp/grafico498.svg
+          diff /tmp/grafico498.svg assets/grafico.svg
+      - name: Servidor responde e fecha
+        run: |
+          ./ara498 serve &
+          PID=$!
+          for i in $(seq 1 20); do curl -sf http://127.0.0.1:4980/api/saude && break; sleep 1; done
+          curl -sf http://127.0.0.1:4980/api/saude
+          test "$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:4980/nao-existe)" = "404"
+          test "$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:4980/api/escala)" = "405"
+          kill $PID
