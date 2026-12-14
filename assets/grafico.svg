@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="516" viewBox="0 0 820 516">
+<rect width="820" height="516" fill="#fdf8ec"/>
+<text x="10" y="38" font-family="Georgia, serif" font-size="30" font-weight="bold" fill="#1a1512">ARA 498 Tipografia — escala 16px × 1.25</text>
+<text x="10" y="64" font-family="monospace" font-size="14" fill="#5d4a36">razão terca-maior · alturas de linha na grade de 8px · gerado localmente, sem rede</text>
+<rect x="190" y="90" width="87" height="26" fill="#c0392b"/><text x="10" y="109" font-family="monospace" font-size="14" fill="#1a1512">legenda</text><text x="287" y="109" font-family="monospace" font-size="14" fill="#1a1512">10.24px / 0.64rem / linha 16px</text>
+<rect x="190" y="134" width="109" height="26" fill="#d35400"/><text x="10" y="153" font-family="monospace" font-size="14" fill="#1a1512">pequeno</text><text x="309" y="153" font-family="monospace" font-size="14" fill="#1a1512">12.8px / 0.8rem / linha 24px</text>
+<rect x="190" y="178" width="136" height="26" fill="#b7950b"/><text x="10" y="197" font-family="monospace" font-size="14" fill="#1a1512">corpo</text><text x="336" y="197" font-family="monospace" font-size="14" fill="#1a1512">16px / 1rem / linha 24px</text>
+<rect x="190" y="222" width="170" height="26" fill="#1e8449"/><text x="10" y="241" font-family="monospace" font-size="14" fill="#1a1512">destaque</text><text x="370" y="241" font-family="monospace" font-size="14" fill="#1a1512">20px / 1.25rem / linha 32px</text>
+<rect x="190" y="266" width="213" height="26" fill="#21618c"/><text x="10" y="285" font-family="monospace" font-size="14" fill="#1a1512">subtitulo</text><text x="413" y="285" font-family="monospace" font-size="14" fill="#1a1512">25px / 1.5625rem / linha 32px</text>
+<rect x="190" y="310" width="266" height="26" fill="#6c3483"/><text x="10" y="329" font-family="monospace" font-size="14" fill="#1a1512">titulo-3</text><text x="466" y="329" font-family="monospace" font-size="14" fill="#1a1512">31.25px / 1.9531rem / linha 40px</text>
+<rect x="190" y="354" width="333" height="26" fill="#922b21"/><text x="10" y="373" font-family="monospace" font-size="14" fill="#1a1512">titulo-2</text><text x="533" y="373" font-family="monospace" font-size="14" fill="#1a1512">39.06px / 2.4414rem / linha 56px</text>
+<rect x="190" y="398" width="416" height="26" fill="#145a32"/><text x="10" y="417" font-family="monospace" font-size="14" fill="#1a1512">titulo-1</text><text x="616" y="417" font-family="monospace" font-size="14" fill="#1a1512">48.83px / 3.0518rem / linha 56px</text>
+<rect x="190" y="442" width="520" height="26" fill="#7d6608"/><text x="10" y="461" font-family="monospace" font-size="14" fill="#1a1512">cartaz</text><text x="720" y="461" font-family="monospace" font-size="14" fill="#1a1512">61.04px / 3.8147rem / linha 72px</text>
+</svg>

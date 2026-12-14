@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+<rect x="8" y="14" width="224" height="212" fill="#c0392b" transform="rotate(-2 120 120)"/>
+<rect x="30" y="4" width="74" height="22" fill="#f0e6be" opacity="0.85" transform="rotate(-8 67 15)"/>
+<rect x="140" y="2" width="74" height="22" fill="#f0e6be" opacity="0.85" transform="rotate(6 177 13)"/>
+<text x="120" y="128" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="104" fill="#fdf3d8">Aa</text>
+<text x="120" y="172" text-anchor="middle" font-family="Impact, 'Arial Narrow Bold', sans-serif" font-size="34" letter-spacing="3" fill="#fdf3d8">498</text>
+<text x="120" y="202" text-anchor="middle" font-family="'Courier New', monospace" font-size="17" letter-spacing="4" fill="#f9eec9">TIPOGRAFIA</text>
+<path d="M52 226 q4 12 8 0 q-4 -6 -8 0" fill="#fdf3d8" opacity="0.8"/>
+<path d="M178 226 q4 16 8 0 q-4 -6 -8 0" fill="#fdf3d8" opacity="0.8"/>
+</svg>
